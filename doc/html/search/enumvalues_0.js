@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['veml7700_5fals_5fgain_5f1_0',['VEML7700_ALS_GAIN_1',['../group__veml7700__basic__driver.html#gga857cd98ca49a912b74ae299fa3be40f9a32ee11119f685ae203e9c69e7246c722',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fgain_5f1_5fdiv_5f4_1',['VEML7700_ALS_GAIN_1_DIV_4',['../group__veml7700__basic__driver.html#gga857cd98ca49a912b74ae299fa3be40f9a58c834a3419975d9d0565357110a43b1',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fgain_5f1_5fdiv_5f8_2',['VEML7700_ALS_GAIN_1_DIV_8',['../group__veml7700__basic__driver.html#gga857cd98ca49a912b74ae299fa3be40f9adfd66ca84b1230f6121373dd6b71291c',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fgain_5f2_3',['VEML7700_ALS_GAIN_2',['../group__veml7700__basic__driver.html#gga857cd98ca49a912b74ae299fa3be40f9a8053068f9d24805ce24f4fcead41bac2',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f100ms_4',['VEML7700_ALS_INTEGRATION_TIME_100MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869aba5e53a043ba96dc66611132024c7e34',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f200ms_5',['VEML7700_ALS_INTEGRATION_TIME_200MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869a8369a46bba466b1b89afb7e46e6fa556',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f25ms_6',['VEML7700_ALS_INTEGRATION_TIME_25MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869a68257983e942745783da65c895d39cde',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f400ms_7',['VEML7700_ALS_INTEGRATION_TIME_400MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869a2b0cbd77c1411045b44464cb66d9f0f4',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f50ms_8',['VEML7700_ALS_INTEGRATION_TIME_50MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869a5d863264999ef1de1cbe8713a24e4449',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fintegration_5ftime_5f800ms_9',['VEML7700_ALS_INTEGRATION_TIME_800MS',['../group__veml7700__basic__driver.html#gga7f88b680d9f5c28e8f729fb12aaa6869ab13c7d78bea757d436ba2c77bb3c6f2f',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fmode_5fpower_5fon_10',['VEML7700_ALS_MODE_POWER_ON',['../group__veml7700__basic__driver.html#ggaea8a7a735c5f36690a1c4b8e8e29284da2133b38ac7751e694126af25dcdc3abd',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fmode_5fshut_5fdown_11',['VEML7700_ALS_MODE_SHUT_DOWN',['../group__veml7700__basic__driver.html#ggaea8a7a735c5f36690a1c4b8e8e29284da1e4478e530dba3dafbc4fec569190a3f',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fpersistence_5f1_12',['VEML7700_ALS_PERSISTENCE_1',['../group__veml7700__basic__driver.html#ggad343039f2f3a987f53bd5ac62f347eb1a1ee3cb5578f3895a6a5deb4b9ccf0642',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fpersistence_5f2_13',['VEML7700_ALS_PERSISTENCE_2',['../group__veml7700__basic__driver.html#ggad343039f2f3a987f53bd5ac62f347eb1a34561f74f5c6acf3665ee3c7cc080c45',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fpersistence_5f4_14',['VEML7700_ALS_PERSISTENCE_4',['../group__veml7700__basic__driver.html#ggad343039f2f3a987f53bd5ac62f347eb1a6bca0a360e8c25d6e27f60f7e0c03c65',1,'driver_veml7700.h']]],
+  ['veml7700_5fals_5fpersistence_5f8_15',['VEML7700_ALS_PERSISTENCE_8',['../group__veml7700__basic__driver.html#ggad343039f2f3a987f53bd5ac62f347eb1a39b6c2a3791bd1473b44b9d4edafb64d',1,'driver_veml7700.h']]],
+  ['veml7700_5fbool_5fdisable_16',['VEML7700_BOOL_DISABLE',['../group__veml7700__basic__driver.html#gga09377b54cf8624108d9d5fd3726fd241a2af7b506a2e9f915916ffccd939b9074',1,'driver_veml7700.h']]],
+  ['veml7700_5fbool_5fenable_17',['VEML7700_BOOL_ENABLE',['../group__veml7700__basic__driver.html#gga09377b54cf8624108d9d5fd3726fd241afdc1384f34973638e27617a10ef5d204',1,'driver_veml7700.h']]],
+  ['veml7700_5fpower_5fsaving_5fmode1_18',['VEML7700_POWER_SAVING_MODE1',['../group__veml7700__basic__driver.html#gga57794b72ff33128904a7bea88f07786bab6790ad15e7f8b21bbffaf443af85058',1,'driver_veml7700.h']]],
+  ['veml7700_5fpower_5fsaving_5fmode2_19',['VEML7700_POWER_SAVING_MODE2',['../group__veml7700__basic__driver.html#gga57794b72ff33128904a7bea88f07786ba69ccddf63980c0f79304bc1d406544df',1,'driver_veml7700.h']]],
+  ['veml7700_5fpower_5fsaving_5fmode3_20',['VEML7700_POWER_SAVING_MODE3',['../group__veml7700__basic__driver.html#gga57794b72ff33128904a7bea88f07786ba57d3fed785eed352be4fa38f2f60b996',1,'driver_veml7700.h']]],
+  ['veml7700_5fpower_5fsaving_5fmode4_21',['VEML7700_POWER_SAVING_MODE4',['../group__veml7700__basic__driver.html#gga57794b72ff33128904a7bea88f07786baa73f65ba9214b8f2a7e92b0cd1b87738',1,'driver_veml7700.h']]]
+];
